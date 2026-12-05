@@ -1,6 +1,6 @@
 # Projeto-pratico-para-compreender-Ransomware-Keylogger-e-defesas
 <div data-importer="socials" align="center">
-<a href="" target="_blank" rel="noopener noreferrer">
+<a href="https://github.com/contatolucsooares/Projeto-pratico-para-compreender-Ransomware-Keylogger-e-defesas/blob/main/README.md" target="_blank" rel="noopener noreferrer">
 <img width="4128" height="1024" alt="Gemini_Generated_Image_28pm4328pm4328pm" src="https://github.com/user-attachments/assets/555d02c8-ef54-443d-af8d-667967e6cc5a" />
 </div>
 
@@ -15,4 +15,4 @@
 <div data-importer="profile-views" align="center">
   <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=contatolucsooares.contatolucsooares&"  />
 </div>
-⚠️ O conteúdo deste repositório foi desenvolvido exclusivamente para fins educacionais e de aprendizado prático em ambiente de laboratório controlado (Metasploitable 2). O uso não autorizado dessas técnicas em sistemas de terceiros é ilegal.
+⚠️ O conteúdo deste repositório foi desenvolvido exclusivamente para fins educacionais e de aprendizado prático em ambiente de laboratório controlado. O uso não autorizado dessas técnicas em sistemas de terceiros é ilegal.
