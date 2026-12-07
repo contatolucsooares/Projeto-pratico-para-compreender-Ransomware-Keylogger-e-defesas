@@ -16,3 +16,14 @@
   <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=contatolucsooares.contatolucsooares&"  />
 </div>
 ⚠️ O conteúdo deste repositório foi desenvolvido exclusivamente para fins educacionais e de aprendizado prático em ambiente de laboratório controlado. O uso não autorizado dessas técnicas em sistemas de terceiros é ilegal.
+</br>
+</br>
+Este projeto prático tem como objetivo apresentar o funcionamento do Ransomware e Keylogger. Vamos mostrar na prática, como essas ameaças digitais funcionam, como capturam ou sequestram dados, e principalmente como podemos detectar, mitigar e nos proteger delas no mundo real.
+</br>
+</br>
+O ransomware é um tipo de software malicioso (malware) projetado para sequestrar dados ou o acesso a um sistema de computação. Ao infectar um dispositivo, ele criptografa os arquivos da vítima ou bloqueia o uso do sistema, exigindo o pagamento de um resgate (geralmente em criptomoedas) em troca da chave de descriptografia.
+</br>
+</br>
+O keylogger (registrador de teclas) é uma tecnologia de monitoramento criada para capturar e registrar secretamente cada tecla pressionada em um computador ou dispositivo. É amplamente utilizado por cibercriminosos para espionagem e roubo de dados.
+</br>
+</br>
