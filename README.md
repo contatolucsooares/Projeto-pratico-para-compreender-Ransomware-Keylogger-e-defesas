@@ -66,4 +66,25 @@ python .\ransoware.py
 Agora vamos fazer o papel inverso, retirar a criptografia. Primeiro passo será criar o arquivo descriptografar.py.
 </br>
 </br>
-
+Após a criação do arquivo vamos digitar o código:
+<pre>
+https://github.com/contatolucsooares/Projeto-pratico-para-compreender-Ransomware-Keylogger-e-defesas/blob/main/descriptografar.py
+</pre>
+<img width="1910" height="1016" alt="image" src="https://github.com/user-attachments/assets/cc6d6a79-09cc-40cd-89a1-5bd2c21b353a" />
+</br>
+</br>
+Para executar o código para retirar a criptografia vamos utilizar:
+<pre>
+python .\descriptografar.py
+</pre>
+<img width="1912" height="1006" alt="image" src="https://github.com/user-attachments/assets/d579c15d-503a-4a82-af85-876c0b870af8" />
+</br>
+</br>
+</br>
+</br>
+Vamos explorar o funcionamento de um Keylogger e o primeiro passo é criar um ambiente. 
+</br>
+</br>
+Crie uma pasta principal no seu sistema operacional e abra no VS Code. Em seguida, crie um arquivo keylogger.py e vamos criar o script:
+</br>
+</br>
