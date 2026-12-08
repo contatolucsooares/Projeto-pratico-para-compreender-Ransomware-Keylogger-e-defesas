@@ -46,12 +46,9 @@ Ao executar o script, todos os dados serão criptografados:
 <pre>
 python .\ransoware.py 
 </pre>
-</br>
-</br>
 <img width="1906" height="1013" alt="image" src="https://github.com/user-attachments/assets/444e811b-dd9a-44e1-b2a6-dcb6b573ddac" />
 </br>
 </br>
 Agora vamos fazer o papel inverso, retirar a criptografia. Primeiro passo será criar o arquivo descriptografar.py.
-</br>
-</br>
+
 
