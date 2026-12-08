@@ -88,3 +88,11 @@ Vamos explorar o funcionamento de um Keylogger e o primeiro passo é criar um am
 Crie uma pasta principal no seu sistema operacional e abra no VS Code. Em seguida, crie um arquivo keylogger.py e vamos criar o script:
 </br>
 </br>
+<pre>
+https://github.com/contatolucsooares/Projeto-pratico-para-compreender-Ransomware-Keylogger-e-defesas/blob/main/keylogger.py
+</pre>
+</br>
+</br>
+<img width="1907" height="1016" alt="image" src="https://github.com/user-attachments/assets/481b991f-ca97-4a7b-9a49-3afaefd35900" />
+</br>
+</br>
