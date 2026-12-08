@@ -43,11 +43,11 @@ O script pode ser visualizado no aquivo "ransomware.py"
 </br>
 </br>
 Ao executar o script, todos os dados serão criptografados:
-</br>
-</br>
 <pre>
 python .\ransoware.py 
 </pre>
+</br>
+</br>
 <img width="1906" height="1013" alt="image" src="https://github.com/user-attachments/assets/444e811b-dd9a-44e1-b2a6-dcb6b573ddac" />
 </br>
 </br>
