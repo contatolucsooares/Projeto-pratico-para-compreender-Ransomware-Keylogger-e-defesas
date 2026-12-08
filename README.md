@@ -33,10 +33,15 @@ Vamos explorar o funcionamento de um Ransomware e o primeiro passo é criar um a
 <img width="1912" height="1011" alt="image" src="https://github.com/user-attachments/assets/799b583a-67e4-4a57-9fa4-44f92f375cb5" />
 </br>
 </br>
-Avançaremos para a criação do script de criptografia. Crie um novo arquivo chamado ransomware.py na pasta do projeto. Esse código terá como função simular a ação de um ransomware, aplicando a criptografia aos arquivos de teste gerados na etapa anterior. E vamos digitar o código.
+Avançaremos para a criação do script em Phyton de criptografia. Crie um novo arquivo chamado ransomware.py na pasta do projeto. Esse código terá como função simular a ação de um ransomware, aplicando a criptografia aos arquivos de teste gerados na etapa anterior. E vamos digitar o código.
 </br>
 </br>
 <img width="1906" height="1018" alt="image" src="https://github.com/user-attachments/assets/35696fe6-63f8-4e64-9b65-3dc1ee831dc2" />
 </br>
 </br>
-
+O script pode ser visualizado no aquivo "ransomware.py"
+</br>
+</br>
+Ao executar o script, podemos vizualizar que todos od dados foram criptografados:
+</br>
+</br>
