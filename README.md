@@ -15,10 +15,10 @@
 <div data-importer="profile-views" align="center">
   <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=contatolucsooares.contatolucsooares&"  />
 </div>
-⚠️ O conteúdo deste repositório foi desenvolvido exclusivamente para fins educacionais e de aprendizado prático em ambiente de laboratório controlado. O uso não autorizado dessas técnicas em sistemas de terceiros é ilegal.
+⚠️ O conteúdo deste repositório foi desenvolvido exclusivamente para fins educacionais e de aprendizado prático em ambiente controlado. O uso não autorizado dessas técnicas em sistemas de terceiros é ilegal.
 </br>
 </br>
-Este projeto prático tem como objetivo apresentar o funcionamento do Ransomware e Keylogger. Vamos mostrar na prática, como essas ameaças digitais funcionam, como capturam ou sequestram dados, e principalmente como podemos detectar, mitigar e nos proteger delas no mundo real.
+Este projeto prático tem como objetivo apresentar o funcionamento do Ransomware e Keylogger. Vamos mostrar na prática como essas ameaças digitais funcionam, como capturam ou sequestram dados, e principalmente como podemos detectar, mitigar e nos proteger delas no mundo real.
 </br>
 </br>
 O ransomware é um tipo de software malicioso (malware) projetado para sequestrar dados ou o acesso a um sistema de computação. Ao infectar um dispositivo, ele criptografa os arquivos da vítima ou bloqueia o uso do sistema, exigindo o pagamento de um resgate (geralmente em criptomoedas) em troca da chave de descriptografia.
@@ -27,7 +27,15 @@ O ransomware é um tipo de software malicioso (malware) projetado para sequestra
 O keylogger (registrador de teclas) é uma tecnologia de monitoramento criada para capturar e registrar secretamente cada tecla pressionada em um computador ou dispositivo. É amplamente utilizado por cibercriminosos para espionagem e roubo de dados.
 </br>
 </br>
-Vamos explorar o funcionamento de um Ransomware e o primeiro passo é criar um ambiente. Crie uma pasta principal no seu sistema operacional e abra-a no VS Code. Em seguida, crie um diretório chamado teste_files contendo dois arquivos de texto: senhas.txt e arquivos_confidenciais.txt. Por fim, insira dados fictícios dentro desses arquivos para que possam ser utilizados como alvo no nosso teste de criptografia.
+Requisitos:
+</br>
+</br>
+Visual Studio Code
+</br>
+</br>
+Vamos explorar o funcionamento de um Ransomware e o primeiro passo é criar um ambiente. 
+</br>
+Crie uma pasta principal no seu sistema operacional e abra-a no VS Code. Em seguida, crie um diretório chamado teste_files contendo dois arquivos de texto: senhas.txt e arquivos_confidenciais.txt. Por fim, insira dados fictícios dentro desses arquivos para que possam ser utilizados como alvo no nosso teste de criptografia.
 </br>
 </br>
 <img width="1912" height="1015" alt="image" src="https://github.com/user-attachments/assets/78341b52-42f9-4a69-bf0b-1c533b0bcf6d" />
