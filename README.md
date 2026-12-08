@@ -35,7 +35,8 @@ Visual Studio Code
 </br>
 Vamos explorar o funcionamento de um Ransomware e o primeiro passo é criar um ambiente. 
 </br>
-Crie uma pasta principal no seu sistema operacional e abra-a no VS Code. Em seguida, crie um diretório chamado teste_files contendo dois arquivos de texto: senhas.txt e arquivos_confidenciais.txt. Por fim, insira dados fictícios dentro desses arquivos para que possam ser utilizados como alvo no nosso teste de criptografia.
+</br>
+Crie uma pasta principal no seu sistema operacional e abra no VS Code. Em seguida, crie um diretório chamado teste_files contendo dois arquivos de texto: senhas.txt e arquivos_confidenciais.txt. Por fim, insira dados fictícios dentro desses arquivos para que possam ser utilizados como alvo no nosso teste de criptografia.
 </br>
 </br>
 <img width="1912" height="1015" alt="image" src="https://github.com/user-attachments/assets/78341b52-42f9-4a69-bf0b-1c533b0bcf6d" />
@@ -48,6 +49,9 @@ Avançaremos para a criação do script em Phyton de criptografia. Crie um novo 
 </br>
 </br>
 O script pode ser visualizado no aquivo "ransomware.py"
+<pre>
+https://github.com/contatolucsooares/Projeto-pratico-para-compreender-Ransomware-Keylogger-e-defesas/blob/main/ransomware.py
+</pre>
 </br>
 </br>
 Ao executar o script, todos os dados serão criptografados:
