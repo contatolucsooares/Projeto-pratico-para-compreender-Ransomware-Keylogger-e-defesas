@@ -30,7 +30,7 @@ O keylogger (registrador de teclas) é uma tecnologia de monitoramento criada pa
 Vamos explorar o funcionamento de um Ransomware e o primeiro passo é criar um ambiente. Crie uma pasta principal no seu sistema operacional e abra-a no VS Code. Em seguida, crie um diretório chamado teste_files contendo dois arquivos de texto: senhas.txt e arquivos_confidenciais.txt. Por fim, insira dados fictícios dentro desses arquivos para que possam ser utilizados como alvo no nosso teste de criptografia.
 </br>
 </br>
-<img width="1912" height="1011" alt="image" src="https://github.com/user-attachments/assets/799b583a-67e4-4a57-9fa4-44f92f375cb5" />
+<img width="1912" height="1015" alt="image" src="https://github.com/user-attachments/assets/78341b52-42f9-4a69-bf0b-1c533b0bcf6d" />
 </br>
 </br>
 Avançaremos para a criação do script em Phyton de criptografia. Crie um novo arquivo chamado ransomware.py na pasta do projeto. Esse código terá como função simular a ação de um ransomware, aplicando a criptografia aos arquivos de teste gerados na etapa anterior. E vamos digitar o código.
