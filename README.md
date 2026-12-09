@@ -96,3 +96,13 @@ https://github.com/contatolucsooares/Projeto-pratico-para-compreender-Ransomware
 <img width="1907" height="1016" alt="image" src="https://github.com/user-attachments/assets/481b991f-ca97-4a7b-9a49-3afaefd35900" />
 </br>
 </br>
+Para rodar o script vamos utilizar o código abaixo:
+<pre>
+python .\keylogger.py
+</pre>
+</br>
+</br>
+<img width="1916" height="1075" alt="image" src="https://github.com/user-attachments/assets/85de8812-380d-445f-823c-f846c92ae0cf" />
+</br>
+</br>
+Com o script rodando, tudo que estiver digitando será salvo no log.txt
