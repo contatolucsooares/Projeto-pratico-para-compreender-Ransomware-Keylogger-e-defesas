@@ -101,8 +101,25 @@ Para rodar o script vamos utilizar o código abaixo:
 python .\keylogger.py
 </pre>
 </br>
+Com o script rodando, tudo que estiver digitando será salvo no log.txt
+</br>
 </br>
 <img width="1916" height="1075" alt="image" src="https://github.com/user-attachments/assets/85de8812-380d-445f-823c-f846c92ae0cf" />
 </br>
 </br>
-Com o script rodando, tudo que estiver digitando será salvo no log.txt
+Agora vamos tornar o nosso script invisível para o usuário. O procedimento é muito simples, vamos editar o arquivo de keylogger.py para keylogger.pyw. No Windows, a extensão .pyw é usada para scripts Python que devem ser executados em segundo plano sem abrir a janela preta do terminal (prompt de comando).
+Enquanto arquivos .py o terminal (prompt de comnado) é aberto e fica muito visível a execução do script. 
+</br>
+</br>
+O próximo passo consiste em automatizar o envio remoto dos dados capturados para o e-mail do atacante. Para realizar esse teste de forma controlada, utilizaremos uma conta de e-mail de teste com as seguintes configurações:
+</br>
+</br>
+Ativar a autenticação de dois fatores (2FA) nas configurações de segurança da conta;
+
+Gerar uma senha de app: acessar myaccount.google.com/apppasswords e criar uma senha exclusiva para o script em Python;
+
+Instalar a dependência necessária: executar o comando pip install secure-smtplib no terminal do VS Code.
+
+Com o ambiente configurado, partiremos para a criação do novo script responsável pelo envio.
+</br>
+</br>
