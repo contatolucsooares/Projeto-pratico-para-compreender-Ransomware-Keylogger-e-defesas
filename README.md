@@ -123,7 +123,14 @@ Gerar uma senha de app: acessar myaccount.google.com/apppasswords e criar uma se
 Instalar a dependência necessária: executar o comando pip install secure-smtplib no terminal do VS Code.
 </br>
 </br>
-Com o ambiente configurado, partiremos para a criação do novo script responsável pelo envio nome keylogger_email.py
+Com o ambiente configurado, partiremos para a criação do novo script responsável pelo envio: nome keylogger_email.py
+</br>
+</br>
+<pre>
+https://github.com/contatolucsooares/Projeto-pratico-para-compreender-Ransomware-Keylogger-e-defesas/blob/main/keylogger_email.py
+</pre>
 </br>
 </br>
 <img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/0eecd220-acc7-4217-927b-441d4d4e9b44" />
+</br>
+</br>
