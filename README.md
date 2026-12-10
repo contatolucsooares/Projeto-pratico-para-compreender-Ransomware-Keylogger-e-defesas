@@ -111,15 +111,19 @@ Agora vamos tornar o nosso script invisível para o usuário. O procedimento é 
 Enquanto arquivos .py o terminal (prompt de comnado) é aberto e fica muito visível a execução do script. 
 </br>
 </br>
-O próximo passo consiste em automatizar o envio remoto dos dados capturados para o e-mail do atacante. Para realizar esse teste de forma controlada, utilizaremos uma conta de e-mail de teste com as seguintes configurações:
+O próximo passo consiste em automatizar o envio remoto dos dados capturados para o e-mail do atacante. Para realizar esse teste, utilizaremos uma conta de e-mail de secundaria com as seguintes configurações:
 </br>
 </br>
 Ativar a autenticação de dois fatores (2FA) nas configurações de segurança da conta;
-
+</br>
+</br>
 Gerar uma senha de app: acessar myaccount.google.com/apppasswords e criar uma senha exclusiva para o script em Python;
-
+</br>
+</br>
 Instalar a dependência necessária: executar o comando pip install secure-smtplib no terminal do VS Code.
-
-Com o ambiente configurado, partiremos para a criação do novo script responsável pelo envio.
 </br>
 </br>
+Com o ambiente configurado, partiremos para a criação do novo script responsável pelo envio nome keylogger_email.py
+</br>
+</br>
+<img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/0eecd220-acc7-4217-927b-441d4d4e9b44" />
