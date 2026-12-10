@@ -134,3 +134,33 @@ https://github.com/contatolucsooares/Projeto-pratico-para-compreender-Ransomware
 <img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/0eecd220-acc7-4217-927b-441d4d4e9b44" />
 </br>
 </br>
+Para executar o script vamos utilizar o comando:
+<pre>
+python .\keylogger_email.py
+</pre>
+Agora tudo que for digitado será enviado para o e-mail teste de forma automática. 
+</br>
+</br>
+Com essas demostrações podemos compreender que a maior parte dos ataques cibernéticos não começa com invasões complexas, mas com um simples clique por distração ou pressa. Tanto no uso pessoal quanto no ambiente corporativo, a prevenção diária é a barreira mais eficaz contra ameaças silenciosas e destrutivas.
+</br>
+</br>
+As principais ameaças escondidas em um clique
+Ransomware (Sequestro de Dados): Um programa malicioso que criptografa todos os seus arquivos, sistemas e servidores, tornando-os inacessíveis. Os criminosos exigem um pagamento de resgate para liberar o acesso sem garantia de devolução, o que pode paralisar completamente as operações de uma empresa ou apagar anos de arquivos pessoais.
+</br>
+</br>
+Keylogger (Espião de Teclado): Uma ameaça silenciosa que registra tudo o que você digita. Sem que você perceba, ele captura senhas bancárias, acessos ao e-mail corporativo, dados de clientes e conversas privadas, enviando tudo diretamente para invasores.
+</br>
+</br>
+E o melhor conselho é:
+Desconfie de links e anexos, mesmo de conhecidos: Golpistas usam técnicas de engenharia social para criar senso de urgência (como "Boleto vencido", "Comprovante de pagamento", "Atualização cadastral obrigatória" ou "Você foi marcado em uma foto"). Antes de clicar, passe o mouse sobre o link para verificar o endereço real e confirme a autenticidade do envio por outro canal (como uma ligação ou mensagem direta).
+</br>
+</br>
+Atenção redobrada a arquivos compactados e executáveis: Evite abrir anexos inesperados com extensões como .zip, .rar, .exe, .bat, .scr ou documentos do Office que pedem para "Habilitar Conteúdo" ou "Habilitar Macros".
+</br>
+</br>
+Mantenha o antivírus ativo e atualizado: Nunca desative a proteção em tempo real do seu antivírus ou do firewall para instalar programas ou abrir arquivos. Verifique regularmente se a ferramenta está operando corretamente e sem alertas pendentes. No ambiente corporativo, nunca tente burlar as políticas de segurança da equipe de TI.
+</br>
+</br>
+Mantenha sistemas e navegadores atualizados: As atualizações corrigem falhas de segurança críticas que os invasores exploram automaticamente.
+</br>
+</br>
